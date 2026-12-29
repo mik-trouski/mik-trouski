@@ -4,7 +4,7 @@ Lead Frontend Engineer at a product company building a monetization platform for
 
 - Own the frontend of its analytics dashboard (Vue, TypeScript) from PRD review to release, and trace production errors in Sentry to root causes.
 - Wrote the plan for a phased migration from Vue 2 to Vue 3 and lead it between feature releases: dependency and security fixes first, then tests before each rewrite, then one small framework switch.
-- Built and run a spec-driven agentic harness in Claude Code that takes a ticket to a merged fix: subagents for spec, code and review, Playwright checks in the browser where needed, and my approval at each gate. Only the code agent can change the source: a hook blocks the others. 70+ bug fixes shipped through it.
+- Built and run a spec-driven agentic harness in Claude Code that takes a ticket to a merged fix: subagents for spec, code and review, Playwright checks in the browser where needed, and my approval at each gate. Only the code agent edits the source: if another agent tries, a hook stops it and asks me. 70+ bug fixes shipped through it.
 - Run weekly error analysis on the agents: each failure is traced to a root cause, and recurring ones become hooks and checks, not more prompt text. I measured the review agent against what happened after merge: later fixes, bugs found by others, and QA returns.
 
 Before that, 4+ years in e-commerce: 5+ production stores on Vue Storefront and Magento 2, across three generations of the stack, from Vue 2 to Nuxt 3.
